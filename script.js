@@ -20,12 +20,20 @@ try {
 } catch (e) {}
 const menu = document.getElementById("menu"),
   mobile = document.getElementById("mobileNav");
-menu.addEventListener("click", () => mobile.classList.toggle("open"));
-mobile
-  .querySelectorAll("a")
-  .forEach((a) =>
-    a.addEventListener("click", () => mobile.classList.remove("open")),
-  );
+menu.addEventListener("click", () => {
+  const isOpen = mobile.classList.toggle("open");
+
+  menu.setAttribute("aria-expanded", String(isOpen));
+  menu.setAttribute("aria-label", isOpen ? "Close menu" : "Open menu");
+});
+
+mobile.querySelectorAll("a").forEach((a) => {
+  a.addEventListener("click", () => {
+    mobile.classList.remove("open");
+    menu.setAttribute("aria-expanded", "false");
+    menu.setAttribute("aria-label", "Open menu");
+  });
+});
 document.querySelectorAll(".filter").forEach((btn) =>
   btn.addEventListener("click", () => {
     document
@@ -89,7 +97,7 @@ const caseStudies = {
     ],
     status: "Completed · Live Demo Available",
     links: [
-      ["Live demo", "https://birukb1152-dot.github.io/mood-movie-finder/"],
+      ["Live demo", "https://moodflix-ashy-pi.vercel.app/"],
       [
         "GitHub repository",
         "https://github.com/birukb1152-dot/mood-movie-finder",
@@ -137,7 +145,7 @@ const caseStudies = {
       ],
     ],
   },
-  
+
   garage: {
     eyebrow: "03 / Full-stack · Business application",
     title: "Abe Garage",
@@ -397,13 +405,12 @@ capCards.forEach((card) => {
   });
 });
 
-
 // =========================================
 // ACTIVE NAVBAR LINK & SCROLL DEPTH
 // =========================================
 const siteHeader = document.querySelector("header");
 const navAnchors = Array.from(
-  document.querySelectorAll('.navlinks a[href^="#"], .mobile-nav a[href^="#"]')
+  document.querySelectorAll('.navlinks a[href^="#"], .mobile-nav a[href^="#"]'),
 );
 const observedSections = navAnchors
   .map((a) => document.querySelector(a.getAttribute("href")))
@@ -439,7 +446,8 @@ function updateActiveFromScroll() {
 
   // Near the bottom of the page, lock onto the last section (e.g. #contact)
   const nearBottom =
-    window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 40;
+    window.innerHeight + window.scrollY >=
+    document.documentElement.scrollHeight - 40;
   if (nearBottom && observedSections.length) {
     setActiveNav(`#${observedSections[observedSections.length - 1].id}`);
     return;
@@ -473,7 +481,7 @@ window.addEventListener(
       requestAnimationFrame(updateActiveFromScroll);
     }
   },
-  { passive: true }
+  { passive: true },
 );
 
 // Initial state on load / hash navigation
