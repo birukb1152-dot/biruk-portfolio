@@ -1,0 +1,695 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Biruk — IT student and  full-stack developer building practical web applications with React, Node.js, PHP, and databases."
+    />
+    <meta name="theme-color" content="#0b0b0d" />
+    <title>Biruk — Full-Stack Developer</title>
+    <link rel="icon" type="image/png" href="./assets/icon.jpeg">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@300;400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="grain" aria-hidden="true"></div>
+    <header>
+      <div class="wrap nav">
+        <a class="brand" href="#top"
+          ><span class="mark">B</span
+          ><span>Biruk<span class="accent">.</span></span></a
+        >
+        <nav class="navlinks" aria-label="Main navigation">
+          <a href="#work">Work</a><a href="#about">About</a
+          ><a href="#skills">Skills</a><a href="#contact">Contact</a>
+        </nav>
+        <div class="navright">
+          <span class="availability"
+            ><i class="dot"></i>OPEN TO OPPORTUNITIES</span
+          ><button class="iconbtn" id="theme" aria-label="Toggle theme">
+            ☼</button
+          ><button class="iconbtn menu" id="menu" aria-label="Open menu">
+            ☰
+          </button>
+        </div>
+      </div>
+      <nav class="mobile-nav" id="mobileNav">
+        <a href="#work">Work</a><a href="#about">About</a
+        ><a href="#skills">Skills</a><a href="#contact">Contact</a>
+      </nav>
+    </header>
+    <main id="top">
+      <div class="wrap hero">
+        <div class="glow"></div>
+        <div style="position: relative; z-index: 1">
+          <div class="eyebrow mono reveal">
+            IT Student <span style="color: var(--muted)">/</span>
+            Full-Stack Developer
+          </div>
+          <h1 class="reveal">
+            I turn ideas into <em>useful web applications.</em>
+          </h1>
+          <p class="intro reveal">
+           I’m Biruk—a Full-Stack Developer who turns real-world problems into fast, reliable web applications. I build across the entire stack, combining clean, intuitive interfaces with robust backend systems.
+          </p>
+          <div class="actions reveal">
+            <a class="btn primary" href="#work"
+              >Explore my work <span>↗</span></a
+            ><a class="btn" href="#contact">Let's connect</a>
+          </div>
+          <div class="hero-meta reveal">
+            <div class="meta">
+              <strong>06</strong><span>Featured projects</span>
+            </div>
+            <div class="meta">
+              <strong>Web</strong><span>Development focus</span>
+            </div>
+            <div class="meta">
+              <strong>ET</strong><span>Based in Ethiopia</span>
+            </div>
+          </div>
+        </div>
+        <div class="portrait reveal">
+          <img
+            src="assets/biruk-portrait.png"
+            alt="Biruk,  full-stack developer, in a dark modern developer studio"
+            loading="eager"
+          />
+          <div class="portrait-label">
+            <span>BIRUK</span><span>DEVELOPER / ETHIOPIA</span>
+          </div>
+        </div>
+      </div>
+
+      <section id="work">
+        <div class="wrap">
+          <div class="section-head reveal">
+            <div>
+              <div class="section-num">01 / Selected work</div>
+              <h2 class="section-title">Projects I've <em>built.</em></h2>
+            </div>
+            <p class="section-note">
+              A collection of projects showcasing my skills in frontend
+              development, full-stack engineering, and building practical
+              software solutions. Each project reflects my learning journey,
+              creativity, and passion for solving real-world problems.
+            </p>
+          </div>
+          <div class="filters reveal" role="group" aria-label="Filter projects">
+            <button class="filter active" data-filter="all">All projects</button
+            ><button class="filter" data-filter="Frontend">Frontend</button
+            ><button class="filter" data-filter="Full-stack">Full-stack</button
+            ><button class="filter" data-filter="Systems">Systems</button>
+          </div>
+          <div class="projects" id="projects">
+            <article
+              class="project reveal"
+              data-category="Frontend"
+              tabindex="0"
+            >
+              <div class="art">
+                <img
+                  class="project-preview"
+                  src="assets/moodflix-preview.jpg"
+                  alt="MoodFlix concept preview showing a dark movie discovery interface"
+                  loading="lazy"
+                /><span class="art-tag">01 / React application</span>
+              </div>
+              <div class="project-info">
+                <div class="project-kicker">Frontend · 2026</div>
+                <h3 class="project-title">MoodFlix</h3>
+                <p class="project-desc">
+                  A mood-based movie discovery app that helps people find films
+                  through genres, search, filters, trailers, and favorites.
+                </p>
+                <div class="tags">
+                  <span class="tag">React</span><span class="tag">Vite</span
+                  ><span class="tag">Tailwind CSS</span
+                  ><span class="tag">TMDB API</span>
+                </div>
+                <div class="project-links">
+                  <a
+                    href="https://birukb1152-dot.github.io/mood-movie-finder/"
+                    target="_blank"
+                    rel="noopener"
+                    >Live demo ↗</a
+                  ><a
+                    href="https://github.com/birukb1152-dot/mood-movie-finder"
+                    target="_blank"
+                    rel="noopener"
+                    >GitHub ↗</a
+                  ><button
+                    class="case-link"
+                    type="button"
+                    data-study="moodflix"
+                  >
+                    Case study ↗
+                  </button>
+                </div>
+              </div>
+            </article>
+            <article
+              class="project reveal"
+              data-category="Frontend"
+              tabindex="0"
+            >
+              <div class="art">
+                <img
+                  class="project-preview"
+                  src="assets/education-dashboard-preview.jpg"
+                  alt="Education administration dashboard concept preview"
+                  loading="lazy"
+                /><span class="art-tag">02 / Dashboard</span>
+              </div>
+              <div class="project-info">
+                <div class="project-kicker">Frontend · Dashboard</div>
+                <h3 class="project-title">Education Admin Dashboard</h3>
+                <p class="project-desc">
+                  An education administration interface with dashboard views,
+                  data visualization, responsive layouts, and a focused dark
+                  visual system.
+                </p>
+                <div class="tags">
+                  <span class="tag">React</span><span class="tag">Vite</span
+                  ><span class="tag">Tailwind CSS</span
+                  ><span class="tag">Recharts</span>
+                </div>
+                <div class="project-links">
+                  <a
+                    href="https://birukb1152-dot.github.io/education_admin_dashboard/"
+                    target="_blank"
+                    rel="noopener"
+                    >Live demo ↗</a
+                  ><a
+                    href="https://github.com/birukb1152-dot/education_admin_dashboard"
+                    target="_blank"
+                    rel="noopener"
+                    >GitHub profile ↗</a
+                  ><button
+                    class="case-link"
+                    type="button"
+                    data-study="education"
+                  >
+                    Case study ↗
+                  </button>
+                </div>
+              </div>
+            </article>
+            <article
+              class="project reveal"
+              data-category="Full-stack"
+              tabindex="0"
+            >
+              <div class="art">
+                <img
+                  class="project-preview"
+                  src="assets/abe-garage-preview.jpg"
+                  alt="Abe Garage automotive service management concept preview"
+                  loading="lazy"
+                /><span class="art-tag">03 / Business application</span>
+              </div>
+              <div class="project-info">
+                <div class="project-kicker">Full-stack · Business system</div>
+                <h3 class="project-title">Abe Garage</h3>
+                <p class="project-desc">
+                  A garage management project focused on organizing workshop
+                  operations and building a structured application backed by a
+                  relational database.
+                </p>
+                <div class="tags">
+                  <span class="tag">Web application</span
+                  ><span class="tag">MySQL</span><span class="tag">Prisma</span>
+                </div>
+                <div class="project-links">
+                  <a
+                    href="https://github.com/birukb1152-dot/Abe_Garage_project"
+                    target="_blank"
+                    rel="noopener"
+                    >GitHub ↗</a
+                  ><button class="case-link" type="button" data-study="garage">
+                    Case study ↗
+                  </button>
+                </div>
+              </div>
+            </article>
+            <article
+              class="project reveal"
+              data-category="Full-stack"
+              tabindex="0"
+            >
+              <div class="art">
+                <img
+                  class="project-preview"
+                  src="assets/urban_land.jpg"
+                  alt="Urban Land development concept preview"
+                  loading="lazy"
+                />
+
+                <span class="art-tag"
+                  >04 / Full-stack · Public service application</span
+                >
+              </div>
+              <div class="project-info">
+                <div class="project-kicker">
+                  Full-stack · Public service application
+                </div>
+                <h3 class="project-title">
+                  Urban Land Management Information System
+                </h3>
+                <p class="project-desc">
+                  A real estate development project focused on creating a
+                  comprehensive platform for managing property listings and
+                  client interactions. relational database.
+                </p>
+                <div class="tags">
+                  <span class="tag">React</span><span class="tag">Vite</span
+                  ><span class="tag">Tailwind CSS</span><span class="tag">Node.js</span><span class="tag">Express.js</span><span class="tag">MongoDB</span><span class="tag">Mongoose</span><span class="tag">JWT</span>
+                </div>
+                <div class="project-links">
+                  <a
+                    href="https://github.com/birukb1152-dot/ULMIS"
+                    target="_blank"
+                    rel="noopener"
+                    >GitHub ↗</a
+                  ><button class="case-link" type="button" data-study="ulmis">
+                    Case study ↗
+                  </button>
+                </div>
+              </div>
+            </article>
+            <article
+              class="project reveal"
+              data-category="Systems"
+              tabindex="0"
+            >
+              <div class="art">
+                <img
+                  class="project-preview"
+                  src="assets/one-card-preview.jpg"
+                  alt="University QR campus identity card concept preview"
+                  loading="lazy"
+                />
+                <span class="art-tag">05 / Campus technology</span>
+              </div>
+              <div class="project-info">
+                <div class="project-kicker">Systems · University project</div>
+                <h3 class="project-title">One Card System</h3>
+                <p class="project-desc">
+                  A university QR-based campus card concept designed to support
+                  identity verification and access to campus services, including
+                  meal access.
+                </p>
+                <div class="tags">
+                  <span class="tag">React</span><span class="tag">Node.js</span
+                  ><span class="tag">MongoDB</span><span class="tag">QR</span>
+                </div>
+                <div class="project-links">
+                  <span class="muted">Academic / concept project</span
+                  ><button class="case-link" type="button" data-study="onecard">
+                    Case study ↗
+                  </button>
+                </div>
+              </div>
+            </article>
+            <article
+              class="project reveal"
+              data-category="Full-stack"
+              tabindex="0"
+            >
+              <div class="art">
+                <img
+                  class="project-preview"
+                  src="assets/smart-bus-preview.jpg"
+                  alt="Smart Bus booking and dispatch system concept preview"
+                  loading="lazy"
+                /><span class="art-tag">06 / In development</span>
+              </div>
+              <div class="project-info">
+                <div class="project-kicker">Full-stack · In development</div>
+                <h3 class="project-title">Smart Bus Booking & Dispatch</h3>
+                <p class="project-desc">
+                  A role-based bus management application with authentication
+                  and separate workflows for administrators, dispatchers,
+                  cashiers, and passengers.
+                </p>
+                <div class="tags">
+                  <span class="tag">PHP</span><span class="tag">MySQL</span
+                  ><span class="tag">MVC</span
+                  ><span class="tag">Authentication</span>
+                </div>
+                <div class="project-links">
+                  <span class="muted">Currently in development</span
+                  ><button class="case-link" type="button" data-study="smartbus">
+                    Case study ↗
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="about">
+        <div class="wrap about-grid">
+          <div class="reveal">
+            <div class="section-num">02 / About</div>
+            <h2 class="section-title">
+              Curious mind.<br /><em>Practical builder.</em>
+            </h2>
+            <div class="about-copy" style="margin-top: 25px">
+              <p>
+                I’m Biruk—a Full-Stack Developer who turns real-world problems into fast, reliable web applications. I build across the entire stack, combining clean, intuitive interfaces with robust backend systems.
+              </p>
+              <p>
+                My approach is hands-on: understand the problem, plan the
+                solution, build it step by step, test it, and improve it. I'm
+                especially interested in creating useful applications for real
+                people and organizations.
+              </p>
+            </div>
+            <a
+              class="btn"
+              href="https://github.com/birukb1152-dot"
+              target="_blank"
+              rel="noopener"
+              >Explore my GitHub ↗</a
+            >
+          </div>
+          <div class="reveal">
+            <div
+              class="mono muted"
+              style="
+                font-size: 10px;
+                letter-spacing: 0.15em;
+                margin-bottom: 28px;
+              "
+            >
+              LEARNING & DEVELOPMENT JOURNEY
+            </div>
+            <div class="timeline">
+              <div class="timeline-item">
+                <div class="timeline-date">PRESENT</div>
+                <h3>Full-Stack Development</h3>
+                <div class="timeline-place">
+                  Independent projects & continuous learning
+                </div>
+                <p>
+                  Building practical web applications while continuously strengthening frontend and backend development skills. Exploring modern frameworks, database integration, authentication, API development, and scalable application architecture through hands-on projects.
+                </p>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-date">CURRENT</div>
+                <h3>Information Technology Student</h3>
+                <div class="timeline-place">University studies · Ethiopia</div>
+                <p>
+                 Pursuing an Information Technology degree, developing a strong foundation in programming, database systems, computer networks, software engineering, and information systems through academic coursework and practical assignments.
+                </p>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-date">ONGOING</div>
+                <h3>Project-Based Practice</h3>
+                <div class="timeline-place">Personal and academic projects</div>
+                <p>
+                  Applying theoretical knowledge to real-world challenges by planning, designing, developing, testing, debugging, and documenting software applications. Continuously improving problem-solving, technical decision-making, and software development practices.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="capabilities-section" aria-labelledby="capabilities-heading">
+  <div class="capabilities-header">
+    <div>
+      <p class="capabilities-eyebrow">03 / CAPABILITIES</p>
+      <h2 id="capabilities-heading" class="capabilities-title">
+        Tools I use to <em>build.</em>
+      </h2>
+    </div>
+    <p class="capabilities-lead">
+      A practical toolkit that continues to grow as I work through projects and deepen my understanding of software development.
+    </p>
+  </div>
+
+  <div class="capabilities-grid">
+    <!-- 01 / FRONTEND -->
+    <article class="cap-card is-featured" data-cap-card>
+      <div class="cap-card-top">
+        <div class="cap-meta">
+          <span>01 / FRONTEND</span>
+          <span class="cap-dot" aria-hidden="true"></span>
+        </div>
+        <svg class="cap-icon" viewBox="0 0 48 36" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+          <rect x="2" y="2" width="44" height="32" rx="5" />
+          <line x1="2" y1="10" x2="46" y2="10" />
+          <circle cx="8" cy="6" r="1" fill="currentColor" stroke="none" />
+          <circle cx="12" cy="6" r="1" fill="currentColor" stroke="none" />
+          <path d="M16 19l-5 4 5 4M32 19l5 4-5 4M26 17l-4 12" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </div>
+
+      <h3 class="cap-heading">Interfaces</h3>
+
+      <ul class="cap-pills">
+        <li class="cap-pill"><span class="pill-badge pill-html">5</span>HTML5</li>
+        <li class="cap-pill"><span class="pill-badge pill-css">3</span>CSS3</li>
+        <li class="cap-pill"><span class="pill-badge pill-js">JS</span>JavaScript</li>
+        <li class="cap-pill"><span class="pill-badge pill-react">⚛</span>React</li>
+        <li class="cap-pill"><span class="pill-badge pill-vite">⚡</span>Vite</li>
+        <li class="cap-pill"><span class="pill-badge pill-tw">〜</span>Tailwind CSS</li>
+        <li class="cap-pill">Responsive UI</li>
+      </ul>
+    </article>
+
+    <!-- 02 / BACKEND -->
+    <article class="cap-card" data-cap-card>
+      <div class="cap-card-top">
+        <div class="cap-meta">
+          <span>02 / BACKEND</span>
+          <span class="cap-dot" aria-hidden="true"></span>
+        </div>
+        <svg class="cap-icon" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+          <rect x="6" y="6" width="20" height="12" rx="3" />
+          <rect x="6" y="22" width="20" height="12" rx="3" />
+          <circle cx="11" cy="12" r="1.3" fill="currentColor" stroke="none" />
+          <circle cx="11" cy="28" r="1.3" fill="currentColor" stroke="none" />
+          <path d="M26 12h8v16M30 28h8v10M30 34h8" stroke-linecap="round" />
+          <circle cx="34" cy="28" r="3" />
+        </svg>
+      </div>
+
+      <h3 class="cap-heading">Application logic</h3>
+
+      <ul class="cap-pills">
+        <li class="cap-pill"><span class="pill-badge pill-node">⬢</span>Node.js</li>
+        <li class="cap-pill"><span class="pill-badge pill-ex">ex</span>Express.js</li>
+        <li class="cap-pill"><span class="pill-badge pill-php">php</span>PHP</li>
+        <li class="cap-pill">REST APIs</li>
+        <li class="cap-pill"><span class="pill-badge pill-auth">🔒</span>Authentication</li>
+        <li class="cap-pill">MVC concepts</li>
+      </ul>
+    </article>
+
+    <!-- 03 / DATA & TOOLS -->
+    <article class="cap-card" data-cap-card>
+      <div class="cap-card-top">
+        <div class="cap-meta">
+          <span>03 / DATA &amp; TOOLS</span>
+          <span class="cap-dot" aria-hidden="true"></span>
+        </div>
+        <svg class="cap-icon" viewBox="0 0 44 40" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+          <ellipse cx="18" cy="10" rx="12" ry="5" />
+          <path d="M6 10v18c0 2.8 5.4 5 12 5" />
+          <path d="M30 10v9M6 19c0 2.8 5.4 5 12 5" />
+          <circle cx="33" cy="30" r="5" />
+          <path d="M33 23v2M33 35v2M26 30h2M38 30h2" stroke-linecap="round" />
+        </svg>
+      </div>
+
+      <h3 class="cap-heading">Foundations</h3>
+
+      <ul class="cap-pills">
+        <li class="cap-pill"><span class="pill-badge pill-mongo">🍃</span>MongoDB</li>
+        <li class="cap-pill"><span class="pill-badge pill-sql">🐬</span>MySQL</li>
+        <li class="cap-pill"><span class="pill-badge pill-git">◇</span>Git</li>
+        <li class="cap-pill"><span class="pill-badge pill-gh">●</span>GitHub</li>
+        <li class="cap-pill"><span class="pill-badge pill-pm">◉</span>Postman</li>
+        <li class="cap-pill"><span class="pill-badge pill-vsc">⌘</span>VS Code</li>
+        <li class="cap-pill"><span class="pill-badge pill-linux">▲</span>Linux basics</li>
+      </ul>
+    </article>
+  </div>
+</section>
+
+
+      <section id="contact">
+        <div class="wrap contact-grid">
+          <div class="reveal">
+            <div class="section-num">04 / Contact</div>
+            <h2 class="section-title">
+              Have an idea?<br />Let's make it <em>real.</em>
+            </h2>
+            <p class="contact-copy" style="margin-top: 22px">
+             I welcome opportunities to contribute to development teams through internships, full-stack developer roles, and collaborative projects where I can apply my skills, gain practical experience, and grow as a software developer.
+            </p>
+            <a class="email" href="mailto:birukb1152@gmail.com"
+              >birukb1152@gmail.com ↗</a
+            >
+            <div class="socials">
+              <a
+                href="https://github.com/birukb1152-dot"
+                target="_blank"
+                rel="noopener"
+                >GitHub ↗</a
+              >
+              <a
+                href="https://www.linkedin.com/in/birukb1152"
+                target="_blank"
+                rel="noopener"
+                >LinkedIn ↗</a
+              >
+              <a href="https://t.me/amha_23" target="_blank" rel="noopener"
+                >Telegram ↗</a
+              >
+              <a href="https://instagram.com/biruk_1152" target="_blank" rel="noopener"
+                >Instagram ↗</a
+              >
+            </div>
+          </div>
+          <form
+            class="contact-form reveal"
+            id="contactForm"
+            action="https://formspree.io/f/xwlbnrvn"
+            method="POST"
+          >
+            <div class="form-honeypot" aria-hidden="true">
+              <label for="website">Leave this field empty</label>
+              <input
+                type="text"
+                id="website"
+                name="_gotcha"
+                tabindex="-1"
+                autocomplete="off"
+              />
+            </div>
+
+            <input
+              type="hidden"
+              name="_subject"
+              value="New message from Biruk's portfolio"
+            />
+
+            <div class="form-row">
+              <div class="field">
+                <label for="name">Your name *</label>
+                <input
+                  id="name"
+                  name="name"
+                  type="text"
+                  required
+                  maxlength="100"
+                  autocomplete="name"
+                  placeholder="Your name"
+                />
+              </div>
+
+              <div class="field">
+                <label for="email">Your email *</label>
+                <input
+                  id="email"
+                  name="email"
+                  type="email"
+                  required
+                  maxlength="254"
+                  autocomplete="email"
+                  placeholder="you@example.com"
+                />
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="subject">Subject</label>
+              <input
+                id="subject"
+                name="subject"
+                type="text"
+                maxlength="150"
+                placeholder="Project / opportunity / collaboration"
+              />
+            </div>
+
+            <div class="field">
+              <label for="message">Message *</label>
+              <textarea
+                id="message"
+                name="message"
+                required
+                maxlength="5000"
+                placeholder="Tell me a little about what you have in mind..."
+              ></textarea>
+            </div>
+
+            <button class="submit" id="submitButton" type="submit">
+              Send message ↗
+            </button>
+
+            <p
+              class="form-status"
+              id="formStatus"
+              role="status"
+              aria-live="polite"
+            ></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <div class="case-modal" id="caseModal" aria-hidden="true">
+      <section
+        class="case-dialog"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="caseTitle"
+      >
+        <button
+          class="case-close"
+          id="caseClose"
+          type="button"
+          aria-label="Close case study"
+        >
+          ×
+        </button>
+        <div class="case-eyebrow" id="caseEyebrow"></div>
+        <h2 class="case-title" id="caseTitle"></h2>
+        <p class="case-summary" id="caseSummary"></p>
+        <div class="case-grid" id="caseGrid"></div>
+        <div class="case-status" id="caseStatus"></div>
+        <div class="case-footer" id="caseFooter"></div>
+      </section>
+    </div>
+    <footer>
+      <div
+        class="wrap"
+        style="
+          display: flex;
+          justify-content: space-between;
+          gap: 15px;
+          flex-wrap: wrap;
+        "
+      >
+        <span
+          >© <span id="year"></span> Biruk. Built with curiosity & code.</span
+        ><a href="#top">Back to top ↑</a>
+      </div>
+    </footer>
+    <div class="toast" id="toast" role="status"></div>
+    <script src="./script.js"></script>
+  </body>
+</html>
